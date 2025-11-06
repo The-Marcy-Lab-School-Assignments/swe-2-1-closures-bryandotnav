@@ -1,6 +1,7 @@
 # Short Responses
 
 For this short response assignment, aim to write a response with the following qualities (your instructor will give you feedback on these areas):
+
 - [] Addresses all parts of the prompt
 - [] Accurately uses relevant technical terminology
 - [] Is free of grammar and spelling mistakes (double check with grammarly!)
@@ -17,9 +18,7 @@ What are the core principles of encapsulation in object-oriented programming?
 
 ### Response 1
 
-Your response here...
-
----
+the core principles of ecnapsulation is to allow an `inner function` to be able to used by an `outer function` to make data private so it is unable to be used from the outside. It makes it so the data cant be directly affected.
 
 ## Question 2
 
@@ -32,14 +31,14 @@ const multiplyNumsBy = (nums, multiplier) => {
   return nums.map((num) => num * multiplier);
 };
 
-const multiplesOfFive = multiplyNumsBy([1,2,3,4], 5); // [5, 10, 15, 20]
+const multiplesOfFive = multiplyNumsBy([1, 2, 3, 4], 5); // [5, 10, 15, 20]
 ```
 
 First, define what a **closure** is in your own words and then explain how this example includes a closure.
 
 ### Response 2
 
-Your response here...
+A closure is when a `function` is **_defined_** inside of another function. The code snippet above can be considered a closure because it uses `.map()` which is a high order function, basically having a function within a function
 
 ---
 
@@ -55,16 +54,16 @@ const makeAnimal = (name, species, sound) => {
     name: name,
     species: species,
     makeNoise: () => {
-      console.log(`${this.name} the ${this.species} says ${sound}`)
-    }
-  }
+      console.log(`${this.name} the ${this.species} says ${sound}`);
+    },
+  };
   return animal;
-}
+};
 
-const betty = makeAnimal('betty', 'cat', 'meow');
+const betty = makeAnimal("betty", "cat", "meow");
 betty.makeNoise(); // undefined the undefined says meow
 
-const bugs = makeAnimal('bugs', 'bunny', 'whatsup doc');
+const bugs = makeAnimal("bugs", "bunny", "whatsup doc");
 bugs.makeNoise(); // undefined the undefined says meow says whatsup doc
 ```
 
